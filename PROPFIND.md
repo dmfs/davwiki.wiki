@@ -9,11 +9,11 @@
 <!-- --- current_spec_rfc_section: 9.1 -->
 <!-- --- purpose: retrieves properties defined on the resource identified by the Request-URI -->
 
-[[_TOC_]]
+[_TOC_]``
 
 <!-- >>> property-summary-box --><!-- <<< -->
 
-###Description
+### Description
 > The PROPFIND method retrieves properties defined on the resource
 > identified by the Request-URI, if the resource does not have any
 > internal members, or on the resource identified by the Request-URI
@@ -91,7 +91,7 @@
 > validation mechanism for most properties.  This method is both [[safe|Safe Method]]
 > and [[idempotent|Idempotent Method]] (see [Section 9.1 of RFC2616](http://tools.ietf.org/html/rfc2616#section-9.1)).
 
-###PROPFIND Status Codes
+### PROPFIND Status Codes
 
 > This section, as with similar sections for other methods, provides
 > some guidance on error codes and preconditions or postconditions
@@ -103,7 +103,7 @@
 > error with the precondition code '[[DAV::propfind-finite-depth]]' inside the
 > error body.
 
-###Status Codes for Use in 'propstat' Element
+### Status Codes for Use in 'propstat' Element
 
 > In PROPFIND responses, information about individual properties is
 > returned inside 'propstat' elements (see Section 14.22), each
@@ -123,9 +123,9 @@
 >
 > 404 Not Found - The property does not exist.
 
-###Examples
+### Examples
 
-####Retrieving Named Properties
+#### Retrieving Named Properties
 
 **Request**
 
@@ -190,7 +190,7 @@ Content-Length: xxxx
 > the request did not have sufficient access rights to see the third
 > and fourth properties.
 
-####Using 'propname' to Retrieve All Property Names
+#### Using 'propname' to Retrieve All Property Names
 
 **Request**
 
@@ -278,7 +278,7 @@ Content-Length: xxxx
 > Hence, all elements that do not explicitly state the namespace to
 > which they belong are members of the "DAV:" namespace.
 
-####Using So-called 'allprop'
+#### Using So-called 'allprop'
 
 > Note that 'allprop', despite its name, which remains for backward-
 > compatibility, does not return every property, but only dead
@@ -403,7 +403,7 @@ Content-Length: xxxx
 > meaning that it is not a collection ([[DAV::resourcetype]]), and supports
 > both exclusive write and shared write locks ([[DAV::supportedlock]]).
 
-####Using 'allprop' with 'include'
+#### Using 'allprop' with 'include'
 
 **Request**
 
